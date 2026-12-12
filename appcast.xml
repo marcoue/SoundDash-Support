@@ -3,6 +3,25 @@
   <channel>
     <title>SoundDash</title>
     <item>
+      <title>2.0.2</title>
+      <pubDate>Sat, 12 Dec 2026 09:26:49 -0500</pubDate>
+      <link>https://github.com/marcoue/SoundDash-Support</link>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in SoundDash 2.0.2
+
+This maintenance release improves audio stability, AirPlay reliability, and overall responsiveness.
+
+- Improved AirPlay synchronization and long-duration playback.
+- Fixed AirPlay-only profile switching and recovery.
+- Improved equalizer performance and stereo balance consistency.
+- Fixed volume restoration and audio routing issues.
+- Improved settings import validation and error handling.
+- Reduced interface delays when starting and stopping audio routing.</description>
+      <enclosure url="https://github.com/marcoue/SoundDash-Support/releases/download/2.0.2_9/SoundDash.dmg" length="5088312" type="application/octet-stream" sparkle:edSignature="qDcZZR6vmq5Xyij2YwBah+kJFIdd9syh9KU8v0WaG/H7Wz48g22HpRE5smlc6w6dJnzKVAHVh4MOinPaN9GzCQ==" />
+    </item>
+    <item>
       <title>2.0.1</title>
       <pubDate>Mon, 02 Nov 2026 17:05:21 -0500</pubDate>
       <link>https://github.com/marcoue/SoundDash-Support</link>
