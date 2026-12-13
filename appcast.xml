@@ -3,6 +3,18 @@
   <channel>
     <title>SoundDash</title>
     <item>
+      <title>2.0.3</title>
+      <pubDate>Sun, 13 Dec 2026 11:38:27 -0500</pubDate>
+      <link>https://github.com/marcoue/SoundDash-Support</link>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in SoundDash 2.0.3
+
+Added a toggle to activate a check for updates automatically</description>
+      <enclosure url="https://github.com/marcoue/SoundDash-Support/releases/download/2.0.3_10/SoundDash.dmg" length="5099765" type="application/octet-stream" sparkle:edSignature="TveYzgte+RlIr8uyOmrH9QOoJWM6qlwd9Fr56tM8PQ819CFIk+gAViPXYP13fAsDxyD9j/ZIc4mbMV1G3DM/BQ==" />
+    </item>
+    <item>
       <title>2.0.2</title>
       <pubDate>Sat, 12 Dec 2026 09:26:49 -0500</pubDate>
       <link>https://github.com/marcoue/SoundDash-Support</link>
